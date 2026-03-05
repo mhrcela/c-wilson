@@ -1,0 +1,47 @@
+#include <stdio.h>
+
+struct Aluno {
+    char nome[30];
+    char sexo;
+    int idade;
+    float notas[3];
+    
+};
+
+int main()
+{
+    int qtdAlunos;
+    struct Aluno Alunos[100];
+    int soma;
+    
+    printf("Informe a quantidade de alunos: ");
+    scanf("%i", &qtdAlunos);
+
+    for (int i = 0; i < qtdAlunos; i++){
+        printf("Informe o nome do %i° aluno: ", i+1);
+        scanf("%s", Alunos[i].nome);
+        
+        printf("Informe a idade do %i° aluno: ", i+1);
+        scanf("%i", &Alunos[i].idade);
+        
+        printf("Informe o sexo do %i° aluno: ", i+1);
+        scanf(" %c", &Alunos[i].sexo);
+        
+        for (int j = 0; j < 3; j++){
+            printf("Informe a %i° nota: ", j+1);
+            scanf("%f", &Alunos[i].notas[j]);
+            
+            soma += Alunos[i].notas[j];
+        }
+
+        float media = soma / 3;
+    }
+    
+        if (media >= 6) {
+            Alunos[i].aprovado = true;
+            } else {
+            Alunos[i].aprovado = false;
+}
+
+    return 0;
+}
