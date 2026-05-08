@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+//escreva um algoritmo que solicite ao usuario dois  valores reais e apresente:
+// 1 - a soma entre eles
+// 2 - a subtração do primeiro pelo segundo
+// 3 - a multiplicação entre eles
+// 4 - a divisão do primeiro pelo segundo
+// 5 - a exponenciação (primeiro valor base e segundo expoente)
+// 6 - calcular o fatorial do primeiro valor e termial do segundo valor
+// 7 - pesquisar sobre parâmetros com valor default na assinatura das funções
+// utilizar a chamada de funções e usar estrutura de repetição no item 5
+int main()
+{
+   float vlr1, vlr2;
+   printf ("Informe o primeiro valor: ");
+   scanf ("%f", &vlr1);
+   printf ("Informe o segundo valor: ");
+   scanf ("%f", &vlr2);
+}
